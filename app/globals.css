@@ -1,0 +1,20 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --chat-user: #38bdf8;
+  --chat-bot: #fef3c7;
+  --chat-border: #fde68a;
+}
+
+body {
+  font-family:
+    ui-rounded,
+    "PingFang SC",
+    "Hiragino Sans GB",
+    "Microsoft YaHei",
+    "Noto Sans SC",
+    system-ui,
+    sans-serif;
+}
